@@ -27,4 +27,4 @@ git clone https://github.com/mark-mcg/roll-a-ball_base.git
 
 3. Run the Scene
 
-- Open MainScene from Assets/Scenes/.
+- Open MiniGame from Assets/Scenes/.

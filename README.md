@@ -2,7 +2,7 @@
 
 This is a simple Unity project designed to provide a clean starting point to develop the Roll-a-ball from.
 
-**Unity Version:** 2022.3 LTS
+**Unity Version:** 6.3 LTS
 
 **Platform Target:** Windows, MacOS & Linux
 
@@ -15,7 +15,7 @@ To get this project up and running:
 1. Clone the Repository
 
 ```css
-git clone https://github.com/drew-edgar/roll-a-ball_base.git
+git clone https://github.com/mark-mcg/roll-a-ball_base.git
 ```
 2. Open in Unity
 

@@ -32,6 +32,12 @@
 # Visual Studio cache directory
 .vs/
 
+# JetBrains Rider
+.idea/
+
+# VS Code (keep workspace configs out; delete this line if you commit shared settings)
+.vscode/
+
 # Gradle cache directory
 .gradle/
 
